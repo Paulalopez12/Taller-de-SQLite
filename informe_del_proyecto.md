@@ -2,10 +2,6 @@
 
 > Aplicación Android nativa en **Kotlin** para registrar, consultar e inspeccionar medidores localmente mediante **SQLite (`SQLiteOpenHelper`)**, con captura de coordenadas **GPS** en tiempo real.
 
-![Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Language-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
 ---
 
 ## Tabla de contenidos
@@ -124,15 +120,15 @@ Solicita permisos en tiempo de ejecución mediante `ActivityResultContracts.Requ
 
 ## Evidencia visual
 
-| Formulario | Lista de registros | Detalle expandido | Tabla cruda SQLite |
-| :---: | :---: | :---: | :---: |
-| `<img width="245" height="553" alt="image" src="https://github.com/user-attachments/assets/996b81d7-0101-4c6e-a020-2699aa18545e" />
-` | `<img width="246" height="555" alt="image" src="https://github.com/user-attachments/assets/dceb9a19-0c49-49a8-b298-86eef5a994d1" />
-` | `<img width="251" height="554" alt="image" src="https://github.com/user-attachments/assets/904d4f4e-4fc2-4f55-9df3-9d23703b6cbe" />
-` | `<img width="245" height="549" alt="image" src="https://github.com/user-attachments/assets/ba965ea9-182f-4fbb-9982-859ecc7377c7" />
-` |<img width="243" height="549" alt="image" src="https://github.com/user-attachments/assets/f8f0b2c3-772e-4758-a522-98fa0677a108" />
-<img width="1876" height="1050" alt="image" src="https://github.com/user-attachments/assets/8c034aa0-bf32-4dbf-b4c6-9c8ca7c7ca43" />
+| MAIN | HOME | DATOS MEDIDORES | MEDIDORES REGISTRADOS DETALLE | TABLA SQL |
+| :---: | :---: | :---: | :---: | :---: |
+| <img width="245" height="553" alt="Formulario" src="https://github.com/user-attachments/assets/996b81d7-0101-4c6e-a020-2699aa18545e" /> | <img width="246" height="555" alt="Lista de registros" src="https://github.com/user-attachments/assets/dceb9a19-0c49-49a8-b298-86eef5a994d1" /> | <img width="251" height="554" alt="Detalle expandido" src="https://github.com/user-attachments/assets/904d4f4e-4fc2-4f55-9df3-9d23703b6cbe" /> | <img width="245" height="549" alt="Tabla cruda SQLite" src="https://github.com/user-attachments/assets/ba965ea9-182f-4fbb-9982-859ecc7377c7" /> | <img width="243" height="549" alt="Captura adicional" src="https://github.com/user-attachments/assets/f8f0b2c3-772e-4758-a522-98fa0677a108" /> |
 
+### Vista en Android Studio / Database Inspector
+
+<p align="center">
+  <img width="100%" alt="Vista completa en Android Studio" src="https://github.com/user-attachments/assets/8c034aa0-bf32-4dbf-b4c6-9c8ca7c7ca43" />
+</p>
 
 
 ---
