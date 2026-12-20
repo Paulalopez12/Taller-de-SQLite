@@ -124,16 +124,19 @@ Solicita permisos en tiempo de ejecución mediante `ActivityResultContracts.Requ
 
 ## Evidencia visual
 
-Agrega tus capturas dentro de la carpeta `capturas/` y enlázalas aquí:
-
 | Formulario | Lista de registros | Detalle expandido | Tabla cruda SQLite |
 | :---: | :---: | :---: | :---: |
-| `capturas/formulario.png` | `capturas/lista.png` | `capturas/detalle.png` | `capturas/sqlite.png` |
+| `<img width="245" height="553" alt="image" src="https://github.com/user-attachments/assets/996b81d7-0101-4c6e-a020-2699aa18545e" />
+` | `<img width="246" height="555" alt="image" src="https://github.com/user-attachments/assets/dceb9a19-0c49-49a8-b298-86eef5a994d1" />
+` | `<img width="251" height="554" alt="image" src="https://github.com/user-attachments/assets/904d4f4e-4fc2-4f55-9df3-9d23703b6cbe" />
+` | `<img width="245" height="549" alt="image" src="https://github.com/user-attachments/assets/ba965ea9-182f-4fbb-9982-859ecc7377c7" />
+` |<img width="243" height="549" alt="image" src="https://github.com/user-attachments/assets/f8f0b2c3-772e-4758-a522-98fa0677a108" />
+<img width="1876" height="1050" alt="image" src="https://github.com/user-attachments/assets/8c034aa0-bf32-4dbf-b4c6-9c8ca7c7ca43" />
+
+
 
 ---
 
 ## Créditos
 
-- **Estudiante:** *(Tu nombre)*
-- **Institución / Carrera:** *(Tu universidad o curso)*
-- **Paquete:** `com.example.apppau`
+- **Estudiante:*PAULA LÓPEZ*
